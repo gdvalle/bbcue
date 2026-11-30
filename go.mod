@@ -3,7 +3,7 @@ module github.com/gdvalle/bbcue
 go 1.26.0
 
 require (
-	cuelang.org/go v0.19.0-0.dev.0.20261127222705-d53722b2b9cd
+	cuelang.org/go v0.19.0-0.dev.0.20261129180237-6536f08e6cdb
 	github.com/rogpeppe/go-internal v1.16.1-0.20261005065351-38c169d642f5
 	github.com/spf13/pflag v1.1.0
 	golang.org/x/tools v0.53.0
