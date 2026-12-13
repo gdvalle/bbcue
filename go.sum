@@ -1,7 +1,7 @@
 cuelabs.dev/go/oci/ociregistry v0.0.0-20261026160121-545c0455168d h1:VQJY+iqMtWilYwcSgEPqBrwqtb01z3n+w7ALc/xmQvk=
 cuelabs.dev/go/oci/ociregistry v0.0.0-20261026160121-545c0455168d/go.mod h1:ETJsQ880PrjcDPD/fN5ovoVEMYd6IzcWAuAESTZXLnU=
-cuelang.org/go v0.19.0-0.dev.0.20261211115340-007e51529974 h1:gA9EJdvl42yLjy2sxSMFVlpD38k7/f9YvMMfUCjsBwU=
-cuelang.org/go v0.19.0-0.dev.0.20261211115340-007e51529974/go.mod h1:zooi8BvbQsvb2vYhb/W0pC/DLKJCPvF/nc5aWnOeDH8=
+cuelang.org/go v0.19.0-0.dev.0.20261212141850-757c35ec2931 h1:tKvyscziQNrLG8369dEJCs1lZFZKrDj6ycoMziuqMrQ=
+cuelang.org/go v0.19.0-0.dev.0.20261212141850-757c35ec2931/go.mod h1:zooi8BvbQsvb2vYhb/W0pC/DLKJCPvF/nc5aWnOeDH8=
 github.com/cockroachdb/apd/v3 v3.2.4-0.20261022180432-e9c7a71a8579 h1:MfyLhikFSi3TUFRRO4PL6It3r+poIFaaKgZ4hPjwB2A=
 github.com/cockroachdb/apd/v3 v3.2.4-0.20261022180432-e9c7a71a8579/go.mod h1:klXJcjp+FffLTHlhIG69tezTDvdP065naDsHzKhYSqc=
 github.com/coder/websocket v1.8.16 h1:3u7G2/C4IF5ncN2CgWFzJDxi6r2YcAkrH4iuhW9Ufwo=
