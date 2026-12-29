@@ -3,7 +3,7 @@ module github.com/gdvalle/bbcue
 go 1.26.0
 
 require (
-	cuelang.org/go v0.19.0-0.dev.0.20261225232148-95018159ac01
+	cuelang.org/go v0.19.0-0.dev.0.20261228002341-2d6a81649d78
 	github.com/rogpeppe/go-internal v1.16.1-0.20261005065351-38c169d642f5
 	github.com/spf13/pflag v1.1.0
 	golang.org/x/tools v0.54.0
@@ -11,7 +11,7 @@ require (
 
 require (
 	cuelabs.dev/go/oci/ociregistry v0.0.0-20261026160121-545c0455168d // indirect
-	github.com/cockroachdb/apd/v3 v3.2.4-0.20261022180432-e9c7a71a8579 // indirect
+	github.com/cockroachdb/apd/v3 v3.2.4-0.20261224201141-4ea784c2deae // indirect
 	github.com/coder/websocket v1.8.16 // indirect
 	github.com/emicklei/proto v1.14.3 // indirect
 	github.com/goccy/go-yaml v1.19.3-0.20260407131736-edee2f91616c // indirect
